@@ -436,7 +436,7 @@ export const BotCanNoLongerJoinProject = meta.story({
 	play: async ({ canvas }) => {
 		await expect(
 			await canvas.findByText(
-				"This approval was closed because that bot can't join this project. Ask Growth Desk to add a public bot.",
+				"This approval was closed because that bot can't join the project. Ask Growth Desk to add a public bot instead.",
 			),
 		).toBeVisible();
 		await expect(canvas.getByRole("link", { name: "Open chat" })).toBeVisible();
